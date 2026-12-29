@@ -4,7 +4,7 @@
 **Full Stack AI Engineer** · Islamabad, Pakistan
 
 
-I build web applications and AI-powered systems, with 5+ years of experience across fintech, e-commerce and SaaS. My work spans backend services, frontend interfaces, API integrations, automation and deployment.
+I build web applications and AI-powered systems, with 4+ years of experience across fintech, e-commerce and SaaS. My work spans backend services, frontend interfaces, API integrations, automation and deployment.
 
 
 ## Technical skills
